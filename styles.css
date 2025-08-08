@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(80, 79, 79);
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    background: url("media/Gemini_Generated_Image_ba1kdfba1kdfba1k.png");
+    color: whitesmoke;
+    height: 75vh;
+}
+
+.header-banner ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    text-decoration: none;
+    padding: 20px;
+    border-bottom: lightgray 0.5px solid;
+    backdrop-filter: blur(17px);
+}
+
+.header-banner ul li a{
+    text-decoration: none;
+    color: rgb(211, 211, 211);
+}
+
+header h1{
+    text-align: center;
+    font-size: 11vh;
+}
+
+.title{
+    display: flex;
+    justify-content: space-between;
+}
+
+.title ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    padding-right: 20px;
+    padding-left: 40px;
+}
+
+.title ul li{
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+.country{
+    padding: 20px;
+}
+
+.about{
+  margin-bottom: 0;
+  justify-self: end;
+  align-self: self-end;
+  background-color: aquamarine;
+}
+
+.box{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 50px auto;
+    perspective: 1200px;
+    transform-style: preserve-3d;
+    animation:animate 20s linear;
+}
+
+@keyframes animate{
+    0%{
+        transform: perspective(1000px) rotateY(0deg);
+    }
+    100%{
+        transform: perspective(1000px) rotateY(360deg);
+    }
+}
+
+.box span{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 75px;
+    height: 75px;
+    margin: -60;
+    transform-origin: center center -400px;
+    transform-style: preserve-3d;
+    transform: rotateY(calc(var(--i) * 45deg)) translateZ(100px);
+    transition: transform 0.5s ease;
+}
+
+ .box span img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border: 2px solid white;
+    border-radius: 18px;
+    height: 100%;
+    object-fit: cover;
+}
+  
+.box-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}.box-container h2{
+    text-align: center;
+    color: whitesmoke;
+}
+
+/*
+.box span img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}   
+*/
