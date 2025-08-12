@@ -10,15 +10,17 @@ body{
 }
 
 header{
+    position: relative;
     display: flex;
     flex-direction: column;
     padding: 0;
     background: url("media/Gemini_Generated_Image_ba1kdfba1kdfba1k.png");
     color: whitesmoke;
     height: 75vh;
+    justify-content: space-between;
 }
 
-.header-banner ul{
+.links{
     display: flex;
     list-style: none;
     justify-content: space-between;
@@ -33,14 +35,23 @@ header{
     color: rgb(211, 211, 211);
 }
 
-header h1{
+.heading{
+    margin-top: 0;
+    padding-top: 0;
+    background-color: none;
+}
+
+.heading h1{
     text-align: center;
-    font-size: 11vh;
+    font-size: 7rem;
 }
 
 .title{
     display: flex;
     justify-content: space-between;
+    margin-top: 0;
+    padding-top: 0;
+    background: none;
 }
 
 .title ul{
@@ -61,10 +72,10 @@ header h1{
 }
 
 .about{
-  margin-bottom: 0;
-  justify-self: end;
-  align-self: self-end;
-  background-color: aquamarine;
+    display: block;
+    max-width: 50rem;
+    margin-bottom: 0;
+    padding: 35px;
 }
 
 .box{
@@ -92,10 +103,10 @@ header h1{
     left: 50%;
     width: 75px;
     height: 75px;
-    margin: -60;
-    transform-origin: center center -400px;
+    margin: -60px;
+    transform-origin: center center -300px;
     transform-style: preserve-3d;
-    transform: rotateY(calc(var(--i) * 45deg)) translateZ(100px);
+    transform: rotateY(calc(var(--i) * 45deg)) translateZ(65px);
     transition: transform 0.5s ease;
 }
 
